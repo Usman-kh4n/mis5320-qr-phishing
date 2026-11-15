@@ -1,0 +1,28 @@
+{
+  "filename": "review.pdf",
+  "sha256": "08a3d4b262bf70f5490cb80ea441bd7f22c0cb3bd8c0e0fb4bae9e3bafe2a49c",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "http://example.org/help",
+      "assessment": {
+        "score": 2,
+        "risk": "REVIEW",
+        "action": "HOLD FOR MANUAL REVIEW",
+        "reasons": [
+          "Unencrypted HTTP destination",
+          "Reserved demonstration domain; not evidence of real-world safety"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 142.3,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}
