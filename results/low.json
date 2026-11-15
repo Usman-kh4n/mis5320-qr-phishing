@@ -1,0 +1,27 @@
+{
+  "filename": "low.pdf",
+  "sha256": "32ee8e925ab6673e38891b7cbfa8b5baa9d3edb96f0aea7a34197c3e82baf7c3",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "https://example.org/guide",
+      "assessment": {
+        "score": 0,
+        "risk": "LOW",
+        "action": "RELEASE CANDIDATE \u2014 HUMAN/POLICY APPROVAL REQUIRED",
+        "reasons": [
+          "Reserved demonstration domain; not evidence of real-world safety"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 233.4,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "filename": "high.pdf",
+  "sha256": "d6b9be5a2da11ed0403cedff8eee200cd161e74c7690d24d613997792fdacb40",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "http://admin@example.net/login",
+      "assessment": {
+        "score": 7,
+        "risk": "HIGH",
+        "action": "QUARANTINE (PROPOSED)",
+        "reasons": [
+          "Unencrypted HTTP destination",
+          "URL contains userinfo before host",
+          "Sensitive-account terminology in URL path or query",
+          "Reserved demonstration domain; not evidence of real-world safety"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 199.9,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}
