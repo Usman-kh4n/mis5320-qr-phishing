@@ -1,0 +1,36 @@
+{
+  "run_utc": "2026-11-25T10:43:54.761119+00:00",
+  "dataset_doi": "10.17632/c2gw7fy2j4.3",
+  "source_sha256": "21093e2902e5441c86a6daf95e86e7c332046e477fdf109a579d7bd81e586d6c",
+  "raw_rows": 11430,
+  "columns": 89,
+  "blank_cells": 0,
+  "duplicate_urls_removed": 1,
+  "invalid_rows_removed": 0,
+  "clean_rows": 11429,
+  "class_counts": {
+    "legitimate": 5715,
+    "phishing": 5714
+  },
+  "risk_by_actual_label": {
+    "legitimate": {
+      "LOW": 2541,
+      "REVIEW": 3174,
+      "HIGH": 0
+    },
+    "phishing": {
+      "LOW": 1847,
+      "REVIEW": 3645,
+      "HIGH": 222
+    }
+  },
+  "evaluation_seconds": 0.158,
+  "method": "Existing deterministic URL rules; no training or tuning.",
+  "limitations": [
+    "No URLs visited.",
+    "Only the URL column is scored; supplied features are retained but unused.",
+    "REVIEW means unresolved and requires further investigation.",
+    "LOW is not proof of safety.",
+    "This evaluates URL triage, not PDF extraction or dynamic inspection."
+  ]
+}

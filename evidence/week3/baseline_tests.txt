@@ -1,0 +1,17 @@
+C:\MIS5320\.venv\Lib\site-packages\fitz\__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+test_html_escape (test_scanner.ScannerTests.test_html_escape) ... ok
+test_http_review (test_scanner.ScannerTests.test_http_review) ... ok
+test_invalid_payload (test_scanner.ScannerTests.test_invalid_payload) ... ok
+test_invalid_pdf (test_scanner.ScannerTests.test_invalid_pdf) ... ok
+test_multiple (test_scanner.ScannerTests.test_multiple) ... ok
+test_no_qr (test_scanner.ScannerTests.test_no_qr) ... ok
+test_oversize (test_scanner.ScannerTests.test_oversize) ... ok
+test_rotated (test_scanner.ScannerTests.test_rotated) ... ok
+test_single_https (test_scanner.ScannerTests.test_single_https) ... ok
+test_userinfo_high (test_scanner.ScannerTests.test_userinfo_high) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.647s
+
+OK

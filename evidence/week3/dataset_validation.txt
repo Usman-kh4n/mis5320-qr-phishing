@@ -1,0 +1,4 @@
+PASS: Every cleaned record has one prediction.
+PASS: Cleaned URLs are unique.
+PASS: Ground-truth labels are preserved.
+PASS: All risk bands are valid.
