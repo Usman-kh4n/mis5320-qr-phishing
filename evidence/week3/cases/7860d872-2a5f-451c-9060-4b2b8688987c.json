@@ -1,0 +1,25 @@
+{
+  "case_id": "7860d872-2a5f-451c-9060-4b2b8688987c",
+  "timestamp_utc": "2026-11-25T10:52:04.323373+00:00",
+  "filename": "no_qr.pdf",
+  "rule_version": "static-url-v1",
+  "status": "INCOMPLETE",
+  "overall_risk": "UNVERIFIED",
+  "proposed_action": "HOLD FOR REVIEW",
+  "sha256": "23ccfeb4b93c80ffed38f63cf17fd3fad710d896797c43fe7cab243dcca8a456",
+  "scan_report": {
+    "filename": "no_qr.pdf",
+    "sha256": "23ccfeb4b93c80ffed38f63cf17fd3fad710d896797c43fe7cab243dcca8a456",
+    "pages": 1,
+    "qr_count": 0,
+    "findings": [],
+    "elapsed_ms": 95.2,
+    "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+    "limitations": [
+      "A missing QR finding is not proof of a safe PDF",
+      "Risk labels are heuristic and unvalidated against real phishing campaigns",
+      "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+    ]
+  },
+  "reason": "No QR decoded; document remains unverified."
+}

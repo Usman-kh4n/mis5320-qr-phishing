@@ -1,0 +1,40 @@
+{
+  "case_id": "02e1732b-ce84-46b8-ade1-48f7aa35b2b9",
+  "timestamp_utc": "2026-11-25T10:50:48.990437+00:00",
+  "filename": "high.pdf",
+  "rule_version": "static-url-v1",
+  "status": "STATIC_COMPLETE",
+  "overall_risk": "HIGH",
+  "proposed_action": "QUARANTINE PROPOSED",
+  "sha256": "d6b9be5a2da11ed0403cedff8eee200cd161e74c7690d24d613997792fdacb40",
+  "scan_report": {
+    "filename": "high.pdf",
+    "sha256": "d6b9be5a2da11ed0403cedff8eee200cd161e74c7690d24d613997792fdacb40",
+    "pages": 1,
+    "qr_count": 1,
+    "findings": [
+      {
+        "page": 1,
+        "payload": "http://admin@example.net/login",
+        "assessment": {
+          "score": 7,
+          "risk": "HIGH",
+          "action": "QUARANTINE (PROPOSED)",
+          "reasons": [
+            "Unencrypted HTTP destination",
+            "URL contains userinfo before host",
+            "Sensitive-account terminology in URL path or query",
+            "Reserved demonstration domain; not evidence of real-world safety"
+          ]
+        }
+      }
+    ],
+    "elapsed_ms": 149.3,
+    "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+    "limitations": [
+      "A missing QR finding is not proof of a safe PDF",
+      "Risk labels are heuristic and unvalidated against real phishing campaigns",
+      "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+    ]
+  }
+}

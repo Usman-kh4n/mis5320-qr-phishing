@@ -1,0 +1,37 @@
+{
+  "case_id": "05db9452-bfd9-4068-9f1a-17ca7cf25a82",
+  "timestamp_utc": "2026-11-25T10:50:47.747216+00:00",
+  "filename": "low.pdf",
+  "rule_version": "static-url-v1",
+  "status": "STATIC_COMPLETE",
+  "overall_risk": "LOW",
+  "proposed_action": "RELEASE CANDIDATE - APPROVAL REQUIRED",
+  "sha256": "32ee8e925ab6673e38891b7cbfa8b5baa9d3edb96f0aea7a34197c3e82baf7c3",
+  "scan_report": {
+    "filename": "low.pdf",
+    "sha256": "32ee8e925ab6673e38891b7cbfa8b5baa9d3edb96f0aea7a34197c3e82baf7c3",
+    "pages": 1,
+    "qr_count": 1,
+    "findings": [
+      {
+        "page": 1,
+        "payload": "https://example.org/guide",
+        "assessment": {
+          "score": 0,
+          "risk": "LOW",
+          "action": "RELEASE CANDIDATE \u2014 HUMAN/POLICY APPROVAL REQUIRED",
+          "reasons": [
+            "Reserved demonstration domain; not evidence of real-world safety"
+          ]
+        }
+      }
+    ],
+    "elapsed_ms": 147.9,
+    "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+    "limitations": [
+      "A missing QR finding is not proof of a safe PDF",
+      "Risk labels are heuristic and unvalidated against real phishing campaigns",
+      "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+    ]
+  }
+}

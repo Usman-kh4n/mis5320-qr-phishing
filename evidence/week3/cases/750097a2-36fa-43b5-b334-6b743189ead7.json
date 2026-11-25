@@ -1,0 +1,10 @@
+{
+  "case_id": "750097a2-36fa-43b5-b334-6b743189ead7",
+  "timestamp_utc": "2026-11-25T10:50:50.954995+00:00",
+  "filename": "missing.pdf",
+  "rule_version": "static-url-v1",
+  "status": "INCOMPLETE",
+  "overall_risk": "UNVERIFIED",
+  "proposed_action": "HOLD FOR REVIEW",
+  "error": "FileNotFoundError: [Errno 2] No such file or directory: 'samples\\\\missing.pdf'"
+}

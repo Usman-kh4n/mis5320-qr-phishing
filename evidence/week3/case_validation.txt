@@ -1,0 +1,4 @@
+PASS: All five case outcomes are correct.
+PASS: Case IDs are unique; UTC timestamps and rule versions exist.
+PASS: Missing-file errors and QR-free results are recorded.
+PASS: Case log matches the individual JSON records.
