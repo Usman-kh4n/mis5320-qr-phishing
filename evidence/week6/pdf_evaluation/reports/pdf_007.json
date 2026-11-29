@@ -1,0 +1,27 @@
+{
+  "filename": "pdf_007.pdf",
+  "sha256": "ab4ec3cf228b6581426f4faa5d02e0d69d600738d06a763608634b73cded84d8",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "https://support.google.com/chromebook/answer/1700055?hl=en",
+      "assessment": {
+        "score": 0,
+        "risk": "LOW",
+        "action": "RELEASE CANDIDATE \u2014 HUMAN/POLICY APPROVAL REQUIRED",
+        "reasons": [
+          "No configured heuristic flags; does not establish that destination is safe"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 241.2,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

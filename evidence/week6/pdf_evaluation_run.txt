@@ -1,0 +1,80 @@
+C:\MIS5320\.venv\Lib\site-packages\fitz\__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+pdf_001: legitimate | decoded=True | LOW | 172.75 ms
+pdf_002: legitimate | decoded=True | LOW | 159.81 ms
+pdf_003: legitimate | decoded=True | REVIEW | 190.81 ms
+pdf_004: legitimate | decoded=True | LOW | 314.81 ms
+pdf_005: legitimate | decoded=True | REVIEW | 241.91 ms
+pdf_006: legitimate | decoded=True | REVIEW | 209.25 ms
+pdf_007: legitimate | decoded=True | LOW | 253.25 ms
+pdf_008: legitimate | decoded=True | REVIEW | 226.11 ms
+pdf_009: legitimate | decoded=True | REVIEW | 239.68 ms
+pdf_010: legitimate | decoded=True | REVIEW | 195.21 ms
+pdf_011: legitimate | decoded=True | LOW | 211.06 ms
+pdf_012: legitimate | decoded=True | REVIEW | 206.40 ms
+pdf_013: legitimate | decoded=True | LOW | 170.96 ms
+pdf_014: legitimate | decoded=True | REVIEW | 169.49 ms
+pdf_015: legitimate | decoded=True | REVIEW | 165.32 ms
+pdf_016: legitimate | decoded=True | REVIEW | 156.62 ms
+pdf_017: legitimate | decoded=True | LOW | 169.28 ms
+pdf_018: legitimate | decoded=True | LOW | 162.75 ms
+pdf_019: legitimate | decoded=True | LOW | 160.96 ms
+pdf_020: legitimate | decoded=True | REVIEW | 162.20 ms
+pdf_021: phishing | decoded=True | REVIEW | 158.56 ms
+pdf_022: phishing | decoded=True | LOW | 158.75 ms
+pdf_023: phishing | decoded=True | LOW | 160.76 ms
+pdf_024: phishing | decoded=True | REVIEW | 173.17 ms
+pdf_025: phishing | decoded=True | LOW | 155.68 ms
+pdf_026: phishing | decoded=True | LOW | 153.38 ms
+pdf_027: phishing | decoded=False | UNVERIFIED | 196.62 ms
+pdf_028: phishing | decoded=True | LOW | 173.70 ms
+pdf_029: phishing | decoded=True | LOW | 185.74 ms
+pdf_030: phishing | decoded=True | LOW | 170.98 ms
+pdf_031: phishing | decoded=True | HIGH | 162.34 ms
+pdf_032: phishing | decoded=True | REVIEW | 165.15 ms
+pdf_033: phishing | decoded=True | LOW | 157.51 ms
+pdf_034: phishing | decoded=True | HIGH | 145.66 ms
+pdf_035: phishing | decoded=True | REVIEW | 150.41 ms
+pdf_036: phishing | decoded=True | LOW | 151.51 ms
+pdf_037: phishing | decoded=True | LOW | 168.14 ms
+pdf_038: phishing | decoded=True | LOW | 147.36 ms
+pdf_039: phishing | decoded=True | REVIEW | 146.39 ms
+pdf_040: phishing | decoded=True | REVIEW | 165.77 ms
+
+Summary:
+{
+  "sample_seed": 42,
+  "source_sha256": "f5543aab1319af8fa64f41fddd73f3c6dbcb71aff933daab9b9d91e971aee522",
+  "pdf_count": 40,
+  "class_counts": {
+    "legitimate": 20,
+    "phishing": 20
+  },
+  "exact_decodes": 39,
+  "decode_success_percent": 97.5,
+  "errors": 0,
+  "mean_processing_ms": 179.65,
+  "p95_processing_ms": 241.91,
+  "maximum_processing_ms": 314.81,
+  "timing_scope": "PDF file reading, scanning and report JSON writing; excludes QR/PDF generation",
+  "risk_by_actual_label": {
+    "legitimate": {
+      "LOW": 9,
+      "REVIEW": 11
+    },
+    "phishing": {
+      "REVIEW": 6,
+      "LOW": 11,
+      "UNVERIFIED": 1,
+      "HIGH": 2
+    }
+  },
+  "limitations": [
+    "Generated PDFs, not collected phishing attachments.",
+    "No URLs visited.",
+    "Single standard-size QR code per PDF.",
+    "Decoding success is not phishing detection accuracy.",
+    "Sample comes from the previously evaluated dataset; it is not an independent holdout set.",
+    "Risk results use deterministic rules, not a trained model."
+  ]
+}

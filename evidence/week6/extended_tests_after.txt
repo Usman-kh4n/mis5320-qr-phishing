@@ -1,0 +1,29 @@
+C:\MIS5320\.venv\Lib\site-packages\fitz\__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+test_html_escape (test_scanner.ScannerTests.test_html_escape) ... ok
+test_http_review (test_scanner.ScannerTests.test_http_review) ... ok
+test_invalid_payload (test_scanner.ScannerTests.test_invalid_payload) ... ok
+test_invalid_pdf (test_scanner.ScannerTests.test_invalid_pdf) ... ok
+test_multiple (test_scanner.ScannerTests.test_multiple) ... ok
+test_no_qr (test_scanner.ScannerTests.test_no_qr) ... ok
+test_oversize (test_scanner.ScannerTests.test_oversize) ... ok
+test_rotated (test_scanner.ScannerTests.test_rotated) ... ok
+test_single_https (test_scanner.ScannerTests.test_single_https) ... ok
+test_userinfo_high (test_scanner.ScannerTests.test_userinfo_high) ... ok
+test_encrypted_pdf (test_week6.Week6Tests.test_encrypted_pdf) ... ok
+test_highest_case_risk (test_week6.Week6Tests.test_highest_case_risk) ... ok
+test_missing_file_is_recorded (test_week6.Week6Tests.test_missing_file_is_recorded) ... ok
+test_multiple_pages (test_week6.Week6Tests.test_multiple_pages) ... ok
+test_no_qr_case_remains_unverified (test_week6.Week6Tests.test_no_qr_case_remains_unverified) ... ok
+test_non_numeric_port_requires_review (test_week6.Week6Tests.test_non_numeric_port_requires_review) ... ok
+test_out_of_range_port_requires_review (test_week6.Week6Tests.test_out_of_range_port_requires_review) ... ok
+test_page_limit (test_week6.Week6Tests.test_page_limit) ... ok
+test_payload_is_escaped_in_report (test_week6.Week6Tests.test_payload_is_escaped_in_report) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.344s
+
+OK
+mixed.pdf: HIGH | STATIC_COMPLETE | C:\Users\mishi\AppData\Local\Temp\tmppcwewjfh\cases\930661d3-d019-4cdd-99e8-e4c458cfc317.json
+missing.pdf: UNVERIFIED | INCOMPLETE | C:\Users\mishi\AppData\Local\Temp\tmpydc6yepg\cases\3dc9cf5e-2627-4c73-bed0-e752c4f22ad8.json
+no_qr.pdf: UNVERIFIED | INCOMPLETE | C:\Users\mishi\AppData\Local\Temp\tmp161l3n5d\cases\3b443739-77eb-4c88-9eed-2bf7c3b3903d.json

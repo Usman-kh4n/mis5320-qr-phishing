@@ -1,0 +1,27 @@
+{
+  "filename": "pdf_017.pdf",
+  "sha256": "379d9ce8a489edf61c2f8d18563ee999486de6c06b6e1e424a9118ae32bd09b1",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "https://www.afrimalin.bj/",
+      "assessment": {
+        "score": 0,
+        "risk": "LOW",
+        "action": "RELEASE CANDIDATE \u2014 HUMAN/POLICY APPROVAL REQUIRED",
+        "reasons": [
+          "No configured heuristic flags; does not establish that destination is safe"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 159.1,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

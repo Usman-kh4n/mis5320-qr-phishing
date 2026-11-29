@@ -1,0 +1,27 @@
+{
+  "filename": "pdf_038.pdf",
+  "sha256": "17399567c93dfde5de6a7c0c5b36c4f98d39f85fd258aed18606fb02c2afc6d2",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "https://atendimento.rnp.br/otrs/customer.pl?Action=CustomerTicketZoom;TicketNumber=40192749",
+      "assessment": {
+        "score": 0,
+        "risk": "LOW",
+        "action": "RELEASE CANDIDATE \u2014 HUMAN/POLICY APPROVAL REQUIRED",
+        "reasons": [
+          "No configured heuristic flags; does not establish that destination is safe"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 139.4,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

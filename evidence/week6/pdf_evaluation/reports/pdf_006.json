@@ -1,0 +1,27 @@
+{
+  "filename": "pdf_006.pdf",
+  "sha256": "be98afbe35ea1fa64a2f796756cb2b3734dba6774e63bcd0f21410e281caa063",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "http://www.studytonight.com/computer-networks/network-topology-types",
+      "assessment": {
+        "score": 2,
+        "risk": "REVIEW",
+        "action": "HOLD FOR MANUAL REVIEW",
+        "reasons": [
+          "Unencrypted HTTP destination"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 198.5,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

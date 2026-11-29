@@ -1,0 +1,27 @@
+{
+  "filename": "pdf_019.pdf",
+  "sha256": "2d85c44c1ce0fed0a547c0069d0bba2a3a265660a432d40d2dc80ff4dc86fb7b",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "https://beta.tastemakersafrica.com/",
+      "assessment": {
+        "score": 0,
+        "risk": "LOW",
+        "action": "RELEASE CANDIDATE \u2014 HUMAN/POLICY APPROVAL REQUIRED",
+        "reasons": [
+          "No configured heuristic flags; does not establish that destination is safe"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 151.4,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

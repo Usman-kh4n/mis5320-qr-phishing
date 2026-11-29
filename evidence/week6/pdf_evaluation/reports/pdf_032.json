@@ -1,0 +1,28 @@
+{
+  "filename": "pdf_032.pdf",
+  "sha256": "2f45e3ed1270fd766b2a07197b9a8a75b4502aeff490b4f3c54928c62efa65c7",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "http://zohard.com/.well-known/pki-validation/mod/unblockverification/customer_center/customer-IDPP00C963/identity/identity.php?cmd=_session=&amp;0c0875089ebea1492bb1df1baeb2b354&amp;dispatch=aaff26b39752a70154d93a6fb30797c528c00f0a",
+      "assessment": {
+        "score": 3,
+        "risk": "REVIEW",
+        "action": "HOLD FOR MANUAL REVIEW",
+        "reasons": [
+          "Unencrypted HTTP destination",
+          "Unusually long URL"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 156.4,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

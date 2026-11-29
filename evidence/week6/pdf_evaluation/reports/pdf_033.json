@@ -1,0 +1,27 @@
+{
+  "filename": "pdf_033.pdf",
+  "sha256": "a5a6f193a0fa301d0338ecda86759c7ec88e3fa02d3ff65c1743cb37243e314d",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "https://support-appleld.com.secureupdate.duilawyeryork.com/ap/801d4eaad8854c9?cmd=_update&dispatch=801d4eaad8854c9de&locale=_US",
+      "assessment": {
+        "score": 1,
+        "risk": "LOW",
+        "action": "RELEASE CANDIDATE \u2014 HUMAN/POLICY APPROVAL REQUIRED",
+        "reasons": [
+          "Long or deeply nested hostname"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 148.1,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

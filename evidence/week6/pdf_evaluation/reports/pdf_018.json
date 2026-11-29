@@ -1,0 +1,27 @@
+{
+  "filename": "pdf_018.pdf",
+  "sha256": "14cd1d46b450052ac373dea2a01dcabc57eda2b96d0f25f15118a13cec12993c",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "https://www.tumblr.com/safe-mode?url=https%3A%2F%2Fimperfectlyperfectbeautifulones.tumblr.com%2F",
+      "assessment": {
+        "score": 0,
+        "risk": "LOW",
+        "action": "RELEASE CANDIDATE \u2014 HUMAN/POLICY APPROVAL REQUIRED",
+        "reasons": [
+          "No configured heuristic flags; does not establish that destination is safe"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 153.7,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

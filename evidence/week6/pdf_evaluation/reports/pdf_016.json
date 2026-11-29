@@ -1,0 +1,27 @@
+{
+  "filename": "pdf_016.pdf",
+  "sha256": "e865dec55c09321c2967e990f29fbb89b15a503ddd97f9a50a78989fe563a8db",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "http://bvconline.com.ar",
+      "assessment": {
+        "score": 2,
+        "risk": "REVIEW",
+        "action": "HOLD FOR MANUAL REVIEW",
+        "reasons": [
+          "Unencrypted HTTP destination"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 146.9,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sample_seed": 42,
+  "source_sha256": "f5543aab1319af8fa64f41fddd73f3c6dbcb71aff933daab9b9d91e971aee522",
+  "pdf_count": 40,
+  "class_counts": {
+    "legitimate": 20,
+    "phishing": 20
+  },
+  "exact_decodes": 39,
+  "decode_success_percent": 97.5,
+  "errors": 0,
+  "mean_processing_ms": 179.65,
+  "p95_processing_ms": 241.91,
+  "maximum_processing_ms": 314.81,
+  "timing_scope": "PDF file reading, scanning and report JSON writing; excludes QR/PDF generation",
+  "risk_by_actual_label": {
+    "legitimate": {
+      "LOW": 9,
+      "REVIEW": 11
+    },
+    "phishing": {
+      "REVIEW": 6,
+      "LOW": 11,
+      "UNVERIFIED": 1,
+      "HIGH": 2
+    }
+  },
+  "limitations": [
+    "Generated PDFs, not collected phishing attachments.",
+    "No URLs visited.",
+    "Single standard-size QR code per PDF.",
+    "Decoding success is not phishing detection accuracy.",
+    "Sample comes from the previously evaluated dataset; it is not an independent holdout set.",
+    "Risk results use deterministic rules, not a trained model."
+  ]
+}

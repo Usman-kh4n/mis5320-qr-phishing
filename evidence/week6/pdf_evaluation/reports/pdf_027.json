@@ -1,0 +1,14 @@
+{
+  "filename": "pdf_027.pdf",
+  "sha256": "7de3df4a6617b94f55cfd8aa6ddd8f14d823162da583423cb4f1f8081c9c7095",
+  "pages": 1,
+  "qr_count": 0,
+  "findings": [],
+  "elapsed_ms": 186.9,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

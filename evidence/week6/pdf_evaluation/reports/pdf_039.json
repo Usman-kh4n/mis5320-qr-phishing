@@ -1,0 +1,27 @@
+{
+  "filename": "pdf_039.pdf",
+  "sha256": "691418197440063627aee29956bb5d382d5c137ffa7ca3bc2335659587cb24f7",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "http://ch.net2care.com/ar2/",
+      "assessment": {
+        "score": 2,
+        "risk": "REVIEW",
+        "action": "HOLD FOR MANUAL REVIEW",
+        "reasons": [
+          "Unencrypted HTTP destination"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 138.5,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

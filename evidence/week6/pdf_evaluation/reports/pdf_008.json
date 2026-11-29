@@ -1,0 +1,27 @@
+{
+  "filename": "pdf_008.pdf",
+  "sha256": "24616f1e3f7e4adfc54cb84b12b5d1a24c0ab9393268d66cfb6dedde9ccbe407",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "http://www.digiturkkampanyalari.com/",
+      "assessment": {
+        "score": 2,
+        "risk": "REVIEW",
+        "action": "HOLD FOR MANUAL REVIEW",
+        "reasons": [
+          "Unencrypted HTTP destination"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 214.4,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

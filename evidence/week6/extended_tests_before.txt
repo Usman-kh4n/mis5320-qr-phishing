@@ -1,0 +1,27 @@
+C:\MIS5320\.venv\Lib\site-packages\fitz\__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+test_html_escape (test_scanner.ScannerTests.test_html_escape) ... ok
+test_http_review (test_scanner.ScannerTests.test_http_review) ... ok
+test_invalid_payload (test_scanner.ScannerTests.test_invalid_payload) ... ok
+test_invalid_pdf (test_scanner.ScannerTests.test_invalid_pdf) ... ok
+test_multiple (test_scanner.ScannerTests.test_multiple) ... ok
+test_no_qr (test_scanner.ScannerTests.test_no_qr) ... ok
+test_oversize (test_scanner.ScannerTests.test_oversize) ... ok
+test_rotated (test_scanner.ScannerTests.test_rotated) ... ok
+test_single_https (test_scanner.ScannerTests.test_single_https) ... ok
+test_userinfo_high (test_scanner.ScannerTests.test_userinfo_high) ... ok
+test_encrypted_pdf (test_week6.Week6Tests.test_encrypted_pdf) ... ok
+test_highest_case_risk (test_week6.Week6Tests.test_highest_case_risk) ... ok
+test_missing_file_is_recorded (test_week6.Week6Tests.test_missing_file_is_recorded) ... ok
+test_multiple_pages (test_week6.Week6Tests.test_multiple_pages) ... ok
+test_no_qr_case_remains_unverified (test_week6.Week6Tests.test_no_qr_case_remains_unverified) ... ok
+test_page_limit (test_week6.Week6Tests.test_page_limit) ... ok
+test_payload_is_escaped_in_report (test_week6.Week6Tests.test_payload_is_escaped_in_report) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.407s
+
+OK
+mixed.pdf: HIGH | STATIC_COMPLETE | C:\Users\mishi\AppData\Local\Temp\tmpvolhjc8_\cases\918c644f-a3ff-4e0f-ad2a-5ce393fe0f4e.json
+missing.pdf: UNVERIFIED | INCOMPLETE | C:\Users\mishi\AppData\Local\Temp\tmpt3nzdhy5\cases\f49cb03d-434d-4ba2-87fc-d9195a0b1b02.json
+no_qr.pdf: UNVERIFIED | INCOMPLETE | C:\Users\mishi\AppData\Local\Temp\tmpokt7oflw\cases\3276c5b8-40b0-46cf-b672-7cacd8d3cff8.json

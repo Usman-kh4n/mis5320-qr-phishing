@@ -1,0 +1,28 @@
+{
+  "filename": "pdf_040.pdf",
+  "sha256": "5cee3563fa0554c6dfd7867b0bf5830e6af69c9895b8cc881610892a55ef6fff",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "http://donplitka.in.ua/includes/js/up/aicces/myaccount/index.php?enc=7905675e2db2393461529e82232999ce&amp;p=0&amp;dispatch=1cc8f36902951791951d6cde9a9b8acbf66542e7",
+      "assessment": {
+        "score": 3,
+        "risk": "REVIEW",
+        "action": "HOLD FOR MANUAL REVIEW",
+        "reasons": [
+          "Unencrypted HTTP destination",
+          "Sensitive-account terminology in URL path or query"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 156.5,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

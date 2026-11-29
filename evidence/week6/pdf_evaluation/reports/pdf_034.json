@@ -1,0 +1,28 @@
+{
+  "filename": "pdf_034.pdf",
+  "sha256": "248769b2d930baa8a08829c7233b5dc094db073d61ea059f5ab6454bed406868",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "http://35.188.36.185/paypal/www.paypal.com/website/",
+      "assessment": {
+        "score": 4,
+        "risk": "HIGH",
+        "action": "QUARANTINE (PROPOSED)",
+        "reasons": [
+          "Unencrypted HTTP destination",
+          "Direct IPv4 address instead of domain"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 137.4,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "filename": "pdf_035.pdf",
+  "sha256": "73fc5b77662d0cafacbe598c584b35b466a80b8d2e4ef526facdaa0b67ebd314",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "http://outlook-webapp-portal.el.r.appspot.com/linkedrecruiter.html",
+      "assessment": {
+        "score": 3,
+        "risk": "REVIEW",
+        "action": "HOLD FOR MANUAL REVIEW",
+        "reasons": [
+          "Unencrypted HTTP destination",
+          "Long or deeply nested hostname"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 142.3,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}

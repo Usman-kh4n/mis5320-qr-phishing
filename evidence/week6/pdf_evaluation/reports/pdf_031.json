@@ -1,0 +1,30 @@
+{
+  "filename": "pdf_031.pdf",
+  "sha256": "1919f3735252ace06a1cf57e9473184f7a13528a7cc21208711ed866b3419c5a",
+  "pages": 1,
+  "qr_count": 1,
+  "findings": [
+    {
+      "page": 1,
+      "payload": "http://98.126.214.77/ap/signin?openid.pape.max_auth_age=0&amp;openid.return_to=https://www.amazon.co.jp/?ref_=nav_em_hd_re_signin&amp;openid.identity=http://specs.openid.net/auth/2.0/identifier_select&amp;openid.assoc_handle=jpflex&amp;openid.mode=checkid_setup&amp;key=a@b.c&amp;openid.claimed_id=http://specs.openid.net/auth/2.0/identifier_select&amp;openid.ns=http://specs.openid.net/auth/2.0&amp;&amp;ref_=nav_em_hd_clc_signin",
+      "assessment": {
+        "score": 6,
+        "risk": "HIGH",
+        "action": "QUARANTINE (PROPOSED)",
+        "reasons": [
+          "Unencrypted HTTP destination",
+          "Direct IPv4 address instead of domain",
+          "Sensitive-account terminology in URL path or query",
+          "Unusually long URL"
+        ]
+      }
+    }
+  ],
+  "elapsed_ms": 152.1,
+  "mode": "OFFLINE STATIC PROTOTYPE \u2014 NO URLS VISITED",
+  "limitations": [
+    "A missing QR finding is not proof of a safe PDF",
+    "Risk labels are heuristic and unvalidated against real phishing campaigns",
+    "Email connectors, dynamic sandbox and policy enforcement are not implemented"
+  ]
+}
